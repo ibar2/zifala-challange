@@ -1,0 +1,11 @@
+{
+    "SO": {"iso2":"SO","name":"Somalia","capital":"Mogadishu","lat":2.0469,"lon":45.3182},
+    "KE": {"iso2":"KE","name":"Kenya","capital":"Nairobi","lat":-1.286389,"lon":36.817223},
+    "ET": {"iso2":"ET","name":"Ethiopia","capital":"Addis Ababa","lat":9.03,"lon":38.74},
+    "DJ": {"iso2":"DJ","name":"Djibouti","capital":"Djibouti","lat":11.5721,"lon":43.1456},
+    "GB": {"iso2":"GB","name":"United Kingdom","capital":"London","lat":51.5074,"lon":-0.1278},
+    "US": {"iso2":"US","name":"United States","capital":"Washington","lat":38.9072,"lon":-77.0369},
+    "FR": {"iso2":"FR","name":"France","capital":"Paris","lat":48.8566,"lon":2.3522},
+    "DE": {"iso2":"DE","name":"Germany","capital":"Berlin","lat":52.52,"lon":13.4050}
+  }
+  
